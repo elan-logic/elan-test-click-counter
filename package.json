@@ -1,0 +1,12 @@
+{
+  "name": "click-counter-layout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single-page click-counter web app with a clear label and prominent visual layout.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
